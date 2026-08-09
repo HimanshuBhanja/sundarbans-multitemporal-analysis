@@ -1,0 +1,47 @@
+# Geospatial rasters and large imagery
+*.tif
+*.tiff
+*.img
+*.ecw
+*.jp2
+*.sid
+*.vrt
+
+# Vector and geopackage temporary artifacts
+*.gpkg-wal
+*.gpkg-shm
+*.lock
+*.lck
+
+# QGIS project backups/temp
+*.qgs~
+*.qgz~
+*.qgd
+.qgis2/
+
+# ArcGIS temporary/cache files
+*.aprx.lock
+*.atbx.lock
+*.tmp
+*.temp
+*.lock.xml
+*.sr.lock
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# General temporary files
+*.swp
+*.swo
+*~
+/tmp/
+tmp/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
